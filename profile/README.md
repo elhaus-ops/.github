@@ -16,4 +16,4 @@ The **Infrastructure & Operations** organization behind the Elhaus ecosystem, br
 
 ---
 
-[Elhaus Labs](https://github.com/elhaus-labs) · **Elhaus Ops** · [Elhaus Vault](https://github.com/elhaus-vault)
+[Elhaus Labs](https://github.com/elhaus-labs) · **Elhaus Ops** · [Elhaus Tools](https://github.com/elhaus-tools) · [Elhaus Vault](https://github.com/elhaus-vault)
